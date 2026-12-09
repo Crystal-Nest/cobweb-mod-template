@@ -2,7 +2,7 @@
 
 ---
 
-![Minecraft](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/minecraft.svg "Minecraft")[![26.3](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-3.svg "26.3")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.3)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.2](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-2.svg "26.2")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.2)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.1.x](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-1-x.svg "26.1.x")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.1)
+![Minecraft](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/minecraft.svg "Minecraft")[![26.4](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-4.svg "26.4")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.4)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.3](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-3.svg "26.3")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.3)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.2](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-2.svg "26.2")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.2)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![26.1.x](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/minecraft/26-1-x.svg "26.1.x")](https://modrinth.com/mod/cobweb-mod-template/versions?g=26.1)
 
 ![Loader](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/loader.svg "Loader")[![NeoForge](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/neoforge.svg "NeoForge")](https://modrinth.com/mod/cobweb-mod-template/versions?l=neoforge)![Separator](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/separator.svg)[![Fabric](https://raw.githubusercontent.com/crystal-nest/mod-fancy-assets/main/loader/fabric.svg "Fabric")](https://modrinth.com/mod/cobweb-mod-template/versions?l=fabric)
 
@@ -41,7 +41,7 @@ See the [Fzzy Config documentation](https://moddedmc.wiki/en/project/fzzy-config
 
 ## 🔩 **Loader-specific services**
 
-Use Cobweb's `PlatformQueries` for loader/environment and mod-presence queries. The example `PlatformHelper` returns the game directory through Fabric Loader or NeoForge's path registry.
+Use Cobweb's `PlatformQueries` to query the active loader, physical side, launch environment, and loaded mods. The startup example logs the physical side. A singleplayer integrated server shares the `CLIENT` side. The example `PlatformHelper` returns the game directory through Fabric Loader or NeoForge's path registry.
 
 For another loader-specific operation, add a common service interface, provide an implementation in each loader module and declare it in that module's `META-INF/services` file. `Services` resolves the implementation from common code. Keep each descriptor's filename and implementation name aligned when renaming packages.
 

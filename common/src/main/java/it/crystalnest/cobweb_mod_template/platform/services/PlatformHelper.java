@@ -6,7 +6,7 @@ import java.nio.file.Path;
 
 /**
  * Example service for operations implemented through each loader's native API.
- * Use {@link PlatformQueries} for loader, environment and mod-presence queries.
+ * Use {@link PlatformQueries} for loader, physical side, launch environment, and mod-presence queries.
  */
 public interface PlatformHelper {
   /**

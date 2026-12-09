@@ -15,7 +15,7 @@ public final class CommonModLoader {
    * Initializes shared functionality and reports completion of common setup.
    */
   public static void init() {
-    Constants.LOGGER.debug("Initializing {} on {} in {}", Constants.MOD_ID, PlatformQueries.loader(), PlatformQueries.environment());
+    Constants.LOGGER.debug("Initializing {} on {} in {} ({})", Constants.MOD_ID, PlatformQueries.loader(), PlatformQueries.environment(), PlatformQueries.physicalSide());
     Constants.LOGGER.debug("Initialized {} with game directory {}", Constants.MOD_ID, Services.PLATFORM.getGameDirectory());
   }
 }
